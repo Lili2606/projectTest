@@ -1,0 +1,24 @@
+<Solution>
+  <Folder Name="/database/" />
+  <Folder Name="/database/Scripts/">
+    <File Path="data.sql" />
+  </Folder>
+  <Folder Name="/database/tables/">
+    <File Path="Course.sql" />
+    <File Path="Master.sql" />
+    <File Path="Student.sql" />
+    <File Path="StudentTerm.sql" />
+    <File Path="Term.sql" />
+  </Folder>
+  <Folder Name="/src/" />
+  <Folder Name="/src/BusinessLayer/">
+    <Project Path="../project.BusinessLayer/project.BusinessLayer.csproj" />
+  </Folder>
+  <Folder Name="/src/DataLayer/">
+    <Project Path="../project.DataLayer/project.DataLayer.csproj" />
+  </Folder>
+  <Folder Name="/src/presentationLayer/">
+    <Project Path="../WinFormsApp/WinFormsApp.csproj" />
+    <Project Path="project.csproj" />
+  </Folder>
+</Solution>
